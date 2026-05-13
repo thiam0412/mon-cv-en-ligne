@@ -1,0 +1,48 @@
+.contenu{
+    margin:10px auto;   
+    width:500px;
+}
+h2{ 
+    text-align:center;
+    
+}
+
+.contenu hr {
+    border-color:lightblue;
+}
+.contenu h3 {
+   text-align:center;
+}
+
+.image ul {
+    float:right   
+}
+
+.image ul li {
+   list-style-type:None;
+}
+p{
+ margin:0px;
+}
+.contenu .image img{
+    border-radius:100%  
+}
+
+.contenu .formation{
+    padding-top:5;
+    padding-bottom:5px;
+
+}
+.contenu .expérience{
+    padding-top:5;
+    padding-bottom:5px;
+}
+.contenu .projets{
+    padding-top:5;
+    padding-bottom:5px;
+}
+
+.contenu .Compétences{
+     padding-top:5;
+    padding-bottom:5px;
+}
